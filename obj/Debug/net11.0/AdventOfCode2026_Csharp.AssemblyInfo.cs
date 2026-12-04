@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdventOfCode2026_Csharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78868d20a73b03d35b42a080101aa23ec82a4789")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdventOfCode2026_Csharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdventOfCode2026_Csharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

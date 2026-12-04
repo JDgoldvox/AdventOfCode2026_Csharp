@@ -1,0 +1,17 @@
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\bin\Debug\net11.0\AdventOfCode2026_Csharp.exe
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\bin\Debug\net11.0\AdventOfCode2026_Csharp.deps.json
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\bin\Debug\net11.0\AdventOfCode2026_Csharp.runtimeconfig.json
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\bin\Debug\net11.0\AdventOfCode2026_Csharp.runtimeconfig.dev.json
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\bin\Debug\net11.0\AdventOfCode2026_Csharp.dll
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\bin\Debug\net11.0\AdventOfCode2026_Csharp.pdb
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.AssemblyInfoInputs.cache
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.AssemblyInfo.cs
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.csproj.CoreCompileInputs.cache
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.sourcelink.json
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.dll
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\refint\AdventOfCode2026_Csharp.dll
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.pdb
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOfCode2026_Csharp.genruntimeconfig.cache
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\ref\AdventOfCode2026_Csharp.dll
+C:\Users\wang\Documents\Personal\Learning\Csharp\AdventOfCode2026_Csharp\obj\Debug\net11.0\AdventOf.B04F1BF5.Up2Date
